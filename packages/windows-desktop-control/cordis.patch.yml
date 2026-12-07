@@ -1,0 +1,14 @@
+- insert:
+    - id: windows-desktop-control
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: windows
+        transport: stdio
+        # EDIT THIS: point at your own windows-mcp.exe before enabling.
+        command: 'C:\Users\<you>\.local\bin\windows-mcp.exe'
+        args:
+          - serve
+          - '--exclude-tools'
+          - 'Registry,PowerShell'
+        startupTimeoutMs: 120000
+        failOnStartupError: true

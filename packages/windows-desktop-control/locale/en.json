@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Windows desktop control",
+    "description": "Lets the agent see your screen and drive Windows apps through Windows-MCP: screenshots, UI-tree snapshots, clicking, typing, scrolling, shortcuts, window and app control, clipboard, processes, and file operations. The Registry and PowerShell tools are excluded, so the agent has no registry access through this connection. Windows-MCP does not elevate itself. Ask for a desktop action, such as \"click Save in the open app\" or \"screenshot my screen\"; the tools appear as mcp__windows__<tool>. While the agent holds the desktop it shows an on-screen indicator, and you can take control back by moving the mouse substantially or pressing Ctrl+Alt+Shift+Backspace. Screenshots and snapshots are sent to the model as images and UI text, so on-screen content reaches your model provider. Turning the plugin off removes all of these tools.",
+    "detail": "docs/DETAIL.md"
+  }
+}

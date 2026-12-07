@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "One-step rewind",
+    "description": "Rolls the last turn's conversation and the workspace files it changed back to the moment before that turn started. Run /rewind: a confirmation dialog lists the files it will restore and any file edited after the turn, with 确认撤回 / 取消. On confirm the window continues in a new conversation that ends where the rewound turn began, and the old conversation is hidden from the sidebar and deleted after three days. There is no button and no composer prefill. Scheduled tasks, goals, subagent output, and requests already sent are not undone."
+  }
+}
